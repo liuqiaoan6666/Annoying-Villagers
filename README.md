@@ -1,8 +1,7 @@
-# Annoying-Villagers
 # Annoying Villagers
 > 烦人的村民 | Minecraft 1.20.1‑Forge Modpack
 
-**English | [中文](#-中文介绍)**
+**[English](#annoying‑villagers) | [中文](#‑中文介绍)**
 
 A fan‑made Minecraft 1.20.1 Forge modpack inspired by the Annoying Villagers animation series by MrFudgeMonkeyz.
 
